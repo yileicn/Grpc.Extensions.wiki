@@ -1,4 +1,3 @@
 Welcome to the Grpc.Extensions wiki!
 
-1.怎么配制服务端
-2.怎么配制客户端
+1.docker/k8s怎么配制
